@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Admissions at The Modern English High School, Mumbai | TMEHS official website" />
+  <link rel="icon" href="/images/logo.png" />
+  <title>Admissions | TMEHS</title>
+
+  <!-- Tailwind CSS CDN (For Quick Dev) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- PapaParse.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+  <!-- i18next (For multilingual toggle) -->
+  <script src="https://unpkg.com/i18next@21.6.3/dist/umd/i18next.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="font-[Poppins] bg-white text-gray-800">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex items-center">
+          <img src="/images/logo.png" alt="TMEHS Logo" class="h-12 w-auto" />
+          <span class="ml-3 text-xl font-bold text-gray-900">TMEHS</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/public/index.html" class="text-gray-600 hover:text-blue-600">Home</a>
+          <a href="/public/about.html" class="text-gray-600 hover:text-blue-600">About</a>
+          <a href="/public/admissions.html" class="text-gray-900 hover:text-blue-600">Admissions</a>
+          <a href="/public/facilities.html" class="text-gray-600 hover:text-blue-600">Facilities</a>
+          <a href="/public/activities.html" class="text-gray-600 hover:text-blue-600">Activities</a>
+          <a href="/public/circulars.html" class="text-gray-600 hover:text-blue-600">Circulars</a>
+          <a href="/public/contact.html" class="text-gray-600 hover:text-blue-600">Contact</a>
+          <a href="/dashboard/login.html" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Student Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-16 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">Admissions</h1>
+        <p class="text-xl md:text-2xl mb-8">Join the TMEHS Family</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission Process -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-12">Admission Process</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+          <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-xl font-bold text-blue-600">1</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Application</h3>
+          <p class="text-gray-600">Submit the completed application form with required documents</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+          <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-xl font-bold text-blue-600">2</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Assessment</h3>
+          <p class="text-gray-600">Student assessment and parent interview</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+          <div class="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-xl font-bold text-blue-600">3</span>
+          </div>
+          <h3 class="text-xl font-semibold mb-4">Enrollment</h3>
+          <p class="text-gray-600">Complete enrollment and fee payment</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Requirements -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-12">Admission Requirements</h2>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Documents Required</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <span class="text-blue-600 mr-2">•</span>
+              <span>Birth Certificate</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-blue-600 mr-2">•</span>
+              <span>Previous School Records</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-blue-600 mr-2">•</span>
+              <span>Transfer Certificate (if applicable)</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-blue-600 mr-2">•</span>
+              <span>Passport Size Photographs</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-blue-600 mr-2">•</span>
+              <span>Address Proof</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold mb-6">Age Requirements</h3>
+          <div class="space-y-4">
+            <div class="bg-white p-4 rounded-lg">
+              <h4 class="font-semibold">Nursery</h4>
+              <p class="text-gray-600">3-4 years as of June 1st</p>
+            </div>
+            <div class="bg-white p-4 rounded-lg">
+              <h4 class="font-semibold">LKG</h4>
+              <p class="text-gray-600">4-5 years as of June 1st</p>
+            </div>
+            <div class="bg-white p-4 rounded-lg">
+              <h4 class="font-semibold">UKG</h4>
+              <p class="text-gray-600">5-6 years as of June 1st</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fee Structure -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-12">Fee Structure</h2>
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+        <div class="p-6">
+          <p class="text-gray-600 mb-4">For detailed fee structure, please download our fee schedule:</p>
+          <a href="/downloads/fee-structure.pdf" class="bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 inline-block">
+            Download Fee Structure
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact for Admissions -->
+  <section class="py-16 bg-blue-600 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl font-bold mb-6">Ready to Apply?</h2>
+      <p class="text-xl mb-8">Contact our admissions office for more information</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-2xl mx-auto">
+        <div>
+          <h3 class="text-lg font-semibold mb-2">Email</h3>
+          <p>admissions@tmehs.edu.in</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-2">Phone</h3>
+          <p>+91-22-1234-5678</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-lg font-semibold mb-4">TMEHS</h3>
+          <p class="text-gray-400">The Modern English High School, Mumbai</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="/public/about.html" class="text-gray-400 hover:text-white">About Us</a></li>
+            <li><a href="/public/admissions.html" class="text-gray-400 hover:text-white">Admissions</a></li>
+            <li><a href="/public/facilities.html" class="text-gray-400 hover:text-white">Facilities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Resources</h4>
+          <ul class="space-y-2">
+            <li><a href="/public/circulars.html" class="text-gray-400 hover:text-white">Circulars</a></li>
+            <li><a href="/downloads/fee-structure.pdf" class="text-gray-400 hover:text-white">Fee Structure</a></li>
+            <li><a href="/downloads/holiday-notice.pdf" class="text-gray-400 hover:text-white">Holiday Notice</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact</h4>
+          <p class="text-gray-400">Email: info@tmehs.edu.in</p>
+          <p class="text-gray-400">Phone: +91-22-1234-5678</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+        <p class="text-gray-400">&copy; 2024 The Modern English High School. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="/js/main.js"></script>
+</body>
+</html>

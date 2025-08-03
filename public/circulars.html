@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Circulars and Notices at The Modern English High School, Mumbai | TMEHS official website" />
+  <link rel="icon" href="/images/logo.png" />
+  <title>Circulars | TMEHS</title>
+
+  <!-- Tailwind CSS CDN (For Quick Dev) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- PapaParse.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
+  <!-- i18next (For multilingual toggle) -->
+  <script src="https://unpkg.com/i18next@21.6.3/dist/umd/i18next.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="font-[Poppins] bg-white text-gray-800">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-lg fixed w-full z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16">
+        <div class="flex items-center">
+          <img src="/images/logo.png" alt="TMEHS Logo" class="h-12 w-auto" />
+          <span class="ml-3 text-xl font-bold text-gray-900">TMEHS</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="/public/index.html" class="text-gray-600 hover:text-blue-600">Home</a>
+          <a href="/public/about.html" class="text-gray-600 hover:text-blue-600">About</a>
+          <a href="/public/admissions.html" class="text-gray-600 hover:text-blue-600">Admissions</a>
+          <a href="/public/facilities.html" class="text-gray-600 hover:text-blue-600">Facilities</a>
+          <a href="/public/activities.html" class="text-gray-600 hover:text-blue-600">Activities</a>
+          <a href="/public/circulars.html" class="text-gray-900 hover:text-blue-600">Circulars</a>
+          <a href="/public/contact.html" class="text-gray-600 hover:text-blue-600">Contact</a>
+          <a href="/dashboard/login.html" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Student Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-16 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-6">Circulars & Notices</h1>
+        <p class="text-xl md:text-2xl mb-8">Stay Updated with School Announcements</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Circulars -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-12">Latest Circulars</h2>
+      <div class="space-y-6">
+        <!-- Circular 1 -->
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-blue-600">
+          <div class="flex justify-between items-start">
+            <div>
+              <h3 class="text-xl font-semibold mb-2">Annual Sports Day 2024</h3>
+              <p class="text-gray-600 mb-4">Annual Sports Day will be held on 15th December 2024. All students are requested to participate actively.</p>
+              <div class="flex items-center text-sm text-gray-500">
+                <span class="mr-4">📅 Date: 15th December 2024</span>
+                <span class="mr-4">📍 Venue: School Ground</span>
+                <span>👥 For: All Students</span>
+              </div>
+            </div>
+            <div class="flex space-x-2">
+              <a href="/downloads/sports-day-circular.pdf" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 text-sm">Download</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Circular 2 -->
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-green-600">
+          <div class="flex justify-between items-start">
+            <div>
+              <h3 class="text-xl font-semibold mb-2">Parent-Teacher Meeting</h3>
+              <p class="text-gray-600 mb-4">Parent-Teacher Meeting for classes 6-10 will be held on 20th November 2024 from 2:00 PM to 4:00 PM.</p>
+              <div class="flex items-center text-sm text-gray-500">
+                <span class="mr-4">📅 Date: 20th November 2024</span>
+                <span class="mr-4">⏰ Time: 2:00 PM - 4:00 PM</span>
+                <span>👥 For: Classes 6-10</span>
+              </div>
+            </div>
+            <div class="flex space-x-2">
+              <a href="/downloads/ptm-circular.pdf" class="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700 text-sm">Download</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Circular 3 -->
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-orange-600">
+          <div class="flex justify-between items-start">
+            <div>
+              <h3 class="text-xl font-semibold mb-2">Holiday Notice - Diwali</h3>
+              <p class="text-gray-600 mb-4">School will remain closed for Diwali holidays from 12th November to 15th November 2024.</p>
+              <div class="flex items-center text-sm text-gray-500">
+                <span class="mr-4">📅 From: 12th November 2024</span>
+                <span class="mr-4">📅 To: 15th November 2024</span>
+                <span>👥 For: All Students</span>
+              </div>
+            </div>
+            <div class="flex space-x-2">
+              <a href="/downloads/holiday-notice.pdf" class="bg-orange-600 text-white px-4 py-2 rounded-md hover:bg-orange-700 text-sm">Download</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Circular 4 -->
+        <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-purple-600">
+          <div class="flex justify-between items-start">
+            <div>
+              <h3 class="text-xl font-semibold mb-2">Science Exhibition 2024</h3>
+              <p class="text-gray-600 mb-4">Annual Science Exhibition will be held on 25th November 2024. Students can register their projects by 15th November.</p>
+              <div class="flex items-center text-sm text-gray-500">
+                <span class="mr-4">📅 Date: 25th November 2024</span>
+                <span class="mr-4">📍 Venue: School Auditorium</span>
+                <span>👥 For: Classes 8-10</span>
+              </div>
+            </div>
+            <div class="flex space-x-2">
+              <a href="/downloads/science-exhibition.pdf" class="bg-purple-600 text-white px-4 py-2 rounded-md hover:bg-purple-700 text-sm">Download</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Important Downloads -->
+  <section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl font-bold text-center mb-12">Important Downloads</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+          <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl">📋</span>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Academic Calendar</h3>
+          <p class="text-gray-600 mb-4">Complete academic calendar for 2024-25</p>
+          <a href="/downloads/academic-calendar.pdf" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700">Download</a>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+          <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl">💰</span>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Fee Structure</h3>
+          <p class="text-gray-600 mb-4">Detailed fee structure for all classes</p>
+          <a href="/downloads/fee-structure.pdf" class="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700">Download</a>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-md text-center">
+          <div class="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+            <span class="text-2xl">📚</span>
+          </div>
+          <h3 class="text-lg font-semibold mb-2">Book List</h3>
+          <p class="text-gray-600 mb-4">Required books and stationery list</p>
+          <a href="/downloads/book-list.pdf" class="bg-orange-600 text-white px-4 py-2 rounded-md hover:bg-orange-700">Download</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-lg font-semibold mb-4">TMEHS</h3>
+          <p class="text-gray-400">The Modern English High School, Mumbai</p>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="/public/about.html" class="text-gray-400 hover:text-white">About Us</a></li>
+            <li><a href="/public/admissions.html" class="text-gray-400 hover:text-white">Admissions</a></li>
+            <li><a href="/public/facilities.html" class="text-gray-400 hover:text-white">Facilities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Resources</h4>
+          <ul class="space-y-2">
+            <li><a href="/public/circulars.html" class="text-gray-400 hover:text-white">Circulars</a></li>
+            <li><a href="/downloads/fee-structure.pdf" class="text-gray-400 hover:text-white">Fee Structure</a></li>
+            <li><a href="/downloads/holiday-notice.pdf" class="text-gray-400 hover:text-white">Holiday Notice</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold mb-4">Contact</h4>
+          <p class="text-gray-400">Email: info@tmehs.edu.in</p>
+          <p class="text-gray-400">Phone: +91-22-1234-5678</p>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+        <p class="text-gray-400">&copy; 2024 The Modern English High School. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript -->
+  <script src="/js/main.js"></script>
+</body>
+</html>
